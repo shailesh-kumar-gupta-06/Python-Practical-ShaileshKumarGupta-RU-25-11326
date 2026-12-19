@@ -1,0 +1,13 @@
+SERVER LOG ANALYSIS REPORT
+Total Lines: 20
+Total Words: 116
+Total Characters: 956
+INFO: 8
+WARNING: 4
+ERROR: 8
+Top 5 Frequent Words:
+2026-12-19: 20
+INFO: 8
+ERROR: 8
+failed: 8
+User: 4

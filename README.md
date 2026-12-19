@@ -4,7 +4,7 @@
 
 - **Name:** Shailesh Kumar Gupta
 - **ERP Number:** RU-25-11326
-- **Programme:** B.Tech Computer Science and Engineering
+- **Programme:** B.Tech Computer Science and Engineering CyberSecurity
 - **Semester:** 3rd Semester
 - **University:** Rungta International Skills University
 - **Subject:** Python Programming
